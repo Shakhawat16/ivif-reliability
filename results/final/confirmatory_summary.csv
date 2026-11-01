@@ -1,0 +1,10 @@
+hypothesis,test,statistic,threshold,result
+H3a,scores with upper 95% limit of seed share < 0.5 for both anchors,7.0,>= 5 of 11,supported
+H3b,scores with seed share > 0.5 for at least one anchor,4.0,>= 2 of 11,supported
+H3c,smallest ratio of scene-grouped to frame-level interval width,1.27,>= 1.5 on every score,not supported
+H2,variants shifting Qabf by > 2 seed SD with interval excluding zero,2.0,>= 2 of 4,supported
+H4b,source-comparison scores where the visible copy or pixel maximum >= best anchor,3.0,>= 2,supported
+H4a,fused-only minus source-comparison contradiction rate (harmful changes),0.3264,95% interval above zero,supported
+H5a,scores whose test half-width the planner predicts within 25%,7.0,all 11,not supported
+H5b,agreement of outcome classes using 10 of 10 runs per method,1.0,>= 0.90 with <= 50% of runs,not supported
+H1,needs published_gaps.csv (see published_gaps_TEMPLATE.csv),,>= 0.25,pending

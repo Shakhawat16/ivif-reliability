@@ -1,0 +1,8 @@
+{
+  "unsealed_utc": "2026-10-24 08:14:11",
+  "plan_version": "1.0 (frozen 11 October 2026)",
+  "n_test_images": 217,
+  "test_scene_groups": 29,
+  "platform": "kaggle",
+  "torch": "2.11.0+cu128"
+}

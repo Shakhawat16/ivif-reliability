@@ -1,0 +1,17 @@
+{
+ "main": {
+  "hash_max": 6,
+  "gap_max": 8,
+  "inlier_min": 20
+ },
+ "conservative": {
+  "hash_max": 10,
+  "gap_max": 16,
+  "inlier_min": 15
+ },
+ "liberal": {
+  "hash_max": 4,
+  "gap_max": 4,
+  "inlier_min": 30
+ }
+}
